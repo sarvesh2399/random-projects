@@ -1,0 +1,39 @@
+// // (req, res)=>{
+// //     const {userName, email, password} = req.body;
+// // }
+
+// const userModel = require("../models/user.model");
+// const jwt = require("jsonwebtoken");
+
+// async function registerUser(req, res) {
+//     const { username, email, password } = req.body;
+
+//     const user = await userModel.create({
+//         username,
+//         email,
+//         password,
+//     });
+
+//     const token = jwt.sign(
+//         {
+//             id: user._id,
+//         },
+//         process.env.JWT_SECRET,
+//     );
+
+//     res.cookie("token", token);
+
+//     res.status(201).json({
+//         message: "User Registered Successfully",
+//         user
+//     });
+
+
+// }
+
+// module.exports = { registerUser };
+
+
+
+
+// https://imagekit.io/login/?target=%252Fdashboard%252Fmedia-library
